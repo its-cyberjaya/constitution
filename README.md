@@ -57,10 +57,9 @@ V.   To fight for the welfare and interests of FCI students.
 
 #### 1. Members of IT Society are defined as:
 ```
-a. Current active students of the Faculty of Computing Informatics.
-b. Current active students of Multimedia University who submit a membership form
+a. Current active students of Multimedia University who submit a membership form
    for registration in the membership database.
-c. Individuals who agree to this constitution.
+b. Individuals who agree to this constitution.
 ```
 
 #### 2. Members of IT Society have the responsibility to:

@@ -163,8 +163,6 @@ c. Divisions may be formed to carry out specific tasks under event committees
 d. An Event Director may appoint or dismiss the rest of his/her committee
    members and form divisions under the event with advice from the Executive
    Council.
-e. An Event Director can be removed from his/her position through a removal vote that shall be 
-   held in a meeting where at least two-thirds of the Executive Council are present. Removal requries an affirmative vote of at least two-thirds of the voting members of the Executive Council. 
 ```
 
 #### 5. Advisors
@@ -453,6 +451,5 @@ Details below are already reflected in the constitution above and are not to be 
     Added position of Vice President Special Projects.
     First year requirement to only apply to Vice President Special Projects
 + 8/12/2026:
-    Added a removal of Event Directors clause
     Added ability for Divisional Heads to choose any amount of Deputy Heads as necessary. 
 ```

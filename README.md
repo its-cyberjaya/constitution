@@ -131,7 +131,7 @@ a. Divisional committee structure is determined by the sitting Executive
 b. There can be any number of divisions or no divisions at all.
 c. Divisions are usually created in order to fulfill specific roles or carry
    out a specific series of activities.
-d. Each division shall be led by a Head and a Deputy Head.
+d. Each division shall be led by a Head, who shall appoint at least one Deputy Head and may appoint additional Deputy Heads as necessary
 e. Divisional Heads shall be considered a member of the Executive Council.
 f. A Divisional Head may appoint or dismiss the rest of his/her committee
    with advice from the Executive Council.
@@ -450,4 +450,6 @@ Details below are already reflected in the constitution above and are not to be 
 + 15/12/2025:
     Added position of Vice President Special Projects.
     First year requirement to only apply to Vice President Special Projects
++ 8/12/2026:
+    Added ability for Divisional Heads to choose any amount of Deputy Heads as necessary. 
 ```
